@@ -57,3 +57,7 @@ Records are information stored under your domain, such as your avatar, header, w
 ### Custom Records
 
 It is possible to store any key-value pair records alongside standardized records.
+
+## Awesome
+
+[https://nuzulul.github.io/awesome-dweb/#nds](https://nuzulul.github.io/awesome-dweb/#nds)
