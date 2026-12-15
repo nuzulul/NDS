@@ -1,13 +1,13 @@
 # NDS - Nostr Domain System
 
-A Nostr-based decentralized domain system—no CAs, no registrars, and no accounts—serving as an alternative to ENS, IPNS, HNS, PKDNS, etc.
+A [Nostr](https://github.com/nostr-protocol/nostr)-based decentralized domain system—no CAs, no registrars, and no accounts—serving as an alternative to ENS, IPNS, HNS, PKDNS, etc.
 
 ## Domain Standard
 
 ```
  ____________________________Host___________________________________
 |                                                                   |
-npub180cvv07tjdrrgpa0j7j7tmnyl2yr6yr7l8j4s3evf6u64th6gkwsyjh6w6.nostr
+npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr
 |_____________________________________________________________| |___|
                      Bech32 Nostr Public Key                     TLD
 ```
@@ -25,15 +25,18 @@ The `content` is record value.
 
 ```
 {
+  "created_at": 1797321024,
   "kind": 32195,
-  "id": "d7a92714f81d0f712e715556aee69ea6da6bfb287e6baf794a095d301d603ec7",
-  "pubkey": "2729620da105979b22acfdfe9585274a78c282869b493abfa4120d3af2061298",
-  "created_at": 1738869705,
+  "content": "ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/",
   "tags": [
-    ["d", "contentHash"],
+    [
+      "d",
+      "contenthash"
+    ]
   ],
-  "content": "ipfs://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq/",
-  "sig": "36d34e6448fe0223e9999361c39c492a208bc423d2fcdfc2a3404e04df7c22dc65bbbd62dbe8a4373c62e4d29aac285b5aa4bb9b4b8053bd6207a8b45fbd0c98"
+  "pubkey": "c88c330f9f494f10998f82868ac6fb9d80a49f8a93a118d38715c804b5e6f7fe",
+  "id": "fc3a3657f57c7869b66decb9460a8da5aa6453a70500f242067be101ff0e278f",
+  "sig": "43e70ddb8faf2c2dd265d25922b5876905d2a4697b7122f86022728a9bc574781d0c40bf50442b63a63eed0abd892d0c1ac5eb5c1dfab36ff081792b7ea0ebef"
 }
 ```
 
@@ -45,11 +48,11 @@ Records are information stored under your domain, such as your avatar, header, w
 
 |Type|`d` tag|`content` example|
 |---|---|---|
-|Avatar|avatar|ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/I/Bootsa.jpg.webp|
-|Bio or description|description|The free encyclopedia|
-|Website URL|url|ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/|
-|Header/banner|header|ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/I/Bootsa.jpg.webp|
-|Decentralized website|contentHash|ipfs://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze/|
+|Avatar|avatar|ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/nds.png|
+|Bio or description|description|Hello world NDS - Nostr Domain System|
+|Website URL|url|ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/|
+|Header/banner|header|ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/nds.png|
+|Decentralized website|contenthash|ipfs://bafybeiaatfd5mzzvde5hz5cpyz64l66qdorui756kpwxsvafujuqsuiae4/|
 
 ### Custom Records
 
