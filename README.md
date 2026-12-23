@@ -1,6 +1,6 @@
 # NDS - Nostr Domain System
 
-A [Nostr](https://github.com/nostr-protocol/nostr)-based decentralized domain system—no CAs, no registrars, and no accounts—serving as an alternative to ENS, IPNS, HNS, PKDNS, etc.
+A Nostr-based decentralized domain system—no CAs, no registrars, and no accounts—serving as an alternative to ENS, IPNS, HNS, PKDNS, etc.
 
 ## Domain Standard
 
@@ -60,4 +60,8 @@ It is possible to store any key-value pair records alongside standardized record
 
 ## Awesome
 
-[https://nuzulul.github.io/awesome-dweb/#nds](https://nuzulul.github.io/awesome-dweb/#nds)
+[Dwebplorer - https://github.com/nuzulul/Dwebplorer](https://github.com/nuzulul/Dwebplorer)
+
+[Awesome dWeb - https://nuzulul.github.io/awesome-dweb/#nds](https://nuzulul.github.io/awesome-dweb/#nds)
+
+[Hello World NDS - ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr/](ipns://npub1ezxrxrulf983pxv0s2rg43hmnkq2f8u2jws335u8zhyqfd0x7llqu8c9he.nostr/)
